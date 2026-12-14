@@ -29,7 +29,7 @@ jobs:
           python-version: ${{ env.PYTHON_VERSION }}
 
       - name: Install ruff
-        run: pip install ruff
+        run: pip install "ruff==0.15.12"
 
       - name: Run ruff lint
         working-directory: ${{ inputs.service_path }}
